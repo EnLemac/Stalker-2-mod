@@ -1,0 +1,82 @@
+{
+  "stalker_hiss": {
+    "sounds": [
+      "stalkermod:hiss1",
+      "stalkermod:hiss2",
+      "stalkermod:hiss3"
+    ],
+    "subtitle": "subtitles.stalkermod.hiss"
+  },
+  "stalker_ambient": {
+    "sounds": [
+      "stalkermod:amb1",
+      "stalkermod:amb2",
+      "stalkermod:amb3",
+      "stalkermod:amb4"
+    ],
+    "subtitle": "subtitles.stalkermod.ambient"
+  },
+  "stalker_hurt": {
+    "sounds": [
+      "stalkermod:hurt1",
+      "stalkermod:hurt2",
+      "stalkermod:hurt3"
+    ],
+    "subtitle": "subtitles.stalkermod.hurt"
+  },
+  "stalker_death": {
+    "sounds": [
+      "stalkermod:death1"
+    ],
+    "subtitle": "subtitles.stalkermod.death"
+  },
+  "stalker_step": {
+    "sounds": [
+      "stalkermod:step1",
+      "stalkermod:step2",
+      "stalkermod:step3",
+      "stalkermod:step4",
+      "stalkermod:step5",
+      "stalkermod:step6"
+    ],
+    "subtitle": "subtitles.stalkermod.step"
+  },
+  "stalker_chatter": {
+    "sounds": [
+      "stalkermod:chatter1",
+      "stalkermod:chatter2",
+      "stalkermod:chatter3"
+    ],
+    "subtitle": "subtitles.stalkermod.chatter"
+  },
+  "stalker_land": {
+    "sounds": [
+      "stalkermod:land1",
+      "stalkermod:land2"
+    ],
+    "subtitle": "subtitles.stalkermod.land"
+  },
+  "stalker_bite": {
+    "sounds": [
+      {
+        "name": "stalkermod:bite1",
+        "volume": 0.6
+      },
+      "stalkermod:bite2",
+      "stalkermod:bite3"
+    ],
+    "subtitle": "subtitles.stalkermod.bite"
+  },
+  "stalker_whip": {
+    "sounds": [
+      "stalkermod:whip1"
+    ],
+    "subtitle": "subtitles.stalkermod.whip"
+  },
+  "stalker_jump": {
+    "sounds": [
+      "stalkermod:jump1"
+    ],
+    "subtitle": "subtitles.stalkermod.jump"
+  }
+}
